@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>ELIVENT Staff Portal</title>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+
+<!-- STAFF LOGIN (full page) — customers are never sent here; there is no link to this file on the website -->
+<section class="gate" id="gate" hidden>
+  <div class="gate-art">
+    <a class="brand" href="index.html">✦ ELIVENT</a>
+    <h2>Staff Portal</h2>
+    <p>Bookings, schedules, payments, equipment and reports — for the ELIVENT team only.</p>
+  </div>
+  <div class="gate-form">
+    <div class="gate-card">
+      <h1>Staff sign in</h1>
+      <p>Use the username and password given to you by the Owner / General Manager.</p>
+      <form id="login-form" autocomplete="on">
+        <div class="form-grid">
+          <label class="field span2"><span>Username</span><input name="username" required autocomplete="username"></label>
+          <label class="field span2"><span>Password</span><input name="password" type="password" required autocomplete="current-password"></label>
+        </div>
+        <button class="btn primary lg" type="submit">Sign in</button>
+      </form>
+      <p class="hint" style="margin-top:1.2rem"><a href="index.html" style="text-decoration:underline">← Back to the ELIVENT website</a></p>
+      <details class="demo-box">
+        <summary>Demo accounts</summary>
+        <p class="hint" style="margin-top:.5rem">Password for all: <code>elivent123</code>. Remove this box and change the passwords before real use.</p>
+        <div class="demo-accounts" id="demo-accounts"></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div id="portal" class="portal"></div>
+<div id="modal-root"></div>
+<div id="toasts"></div>
+
+<script src="db.js"></script>
+<script src="staff-seed.js"></script>
+<script src="common.js"></script>
+<script src="portal.js"></script>
+</body>
+</html>

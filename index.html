@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ELIVENT — Event Planning &amp; Coordination</title>
+  <meta name="description" content="ELIVENT plans weddings, birthdays, corporate events, school programs and more.">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body class="site">
+
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="site-header">
+    <div class="wrap nav-row">
+
+        <!-- LOGO -->
+        <a href="index.html" class="brand" id="logo" aria-label="ELIVENT">
+            <img src="Pictures\logo.jpg"
+                 alt=""
+                 class="brand-logo">
+
+            <span class="brand-text">ELIVENT</span>
+        </a>
+
+        <!-- MOBILE MENU BUTTON -->
+        <button class="menu-btn"
+                data-action="menu-toggle"
+                aria-label="Menu">
+            ☰
+        </button>
+
+        <!-- NAVIGATION -->
+        <nav class="site-nav" id="site-nav">
+            <a href="#home">Home</a>
+            <a href="#book">Event scheduling</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About Us</a>
+            <a href="#book" class="btn primary">Book now</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<main>
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <div class="ph" data-label=""><img src="C:\Users\user\Desktop\ELIVENT-website (3)\Pictures\logo.jpg" alt="" onerror="this.remove()"></div>
+    <div class="hero-in">
+      <small>Event planning &amp; coordination</small>
+      <h1>Celebrations, planned beautifully from first idea to last dance.</h1>
+      <p>Weddings, birthdays, corporate events, school programs and more — we take care of every detail.</p>
+      <a href="#book" class="btn primary">Book Now</a>
+    </div>
+  </section>
+
+  <!-- ===== What makes us different ===== -->
+  <section class="section gold" id="why">
+    <div class="wrap rows">
+      <div class="row-feature">
+        <div class="ph" data-label="Personalized Planning"><img src="Pictures/planning.jpg" alt="Personalized planning" onerror="this.remove()"></div>
+        <div class="txt"><h3>Personalized Planning</h3><p>We tailor each event to your unique style and preferences, paying attention to every detail for a flawless celebration.</p></div>
+      </div>
+      <div class="row-feature">
+        <div class="ph" data-label="Creative Design"><img src="Pictures/creative.jpg" alt="Creative design" onerror="this.remove()"></div>
+        <div class="txt"><h3>Creative Design</h3><p>Our team crafts innovative themes and decor ideas to bring your vision to life and make your event unforgettable.</p></div>
+      </div>
+      <div class="row-feature">
+        <div class="ph" data-label="Seamless Execution"><img src="Pictures/exec.png" alt="Seamless execution" onerror="this.remove()"></div>
+        <div class="txt"><h3>Seamless Execution</h3><p>From suppliers and schedules to staff and equipment, we coordinate everything on the day so you can simply enjoy.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Services offered</span><h2>Everything your event needs</h2><p>One team for planning, styling, suppliers and on-the-day coordination.</p></div>
+      <div class="card-grid">
+        <article class="card feature"><div class="ico">🗓️</div><h3>Event Planning &amp; Coordination</h3><p>Planning, organizing, and managing events from preparation until completion.</p></article>
+        <article class="card feature"><div class="ico">💍</div><h3>Wedding Planning</h3><p>Venue arrangements, decorations, and full program coordination for your big day.</p></article>
+        <article class="card feature"><div class="ico">🎉</div><h3>Social &amp; Special Events</h3><p>Birthdays, anniversaries, private parties, public celebrations, festivals and other special occasions.</p></article>
+        <article class="card feature"><div class="ico">🏢</div><h3>Corporate Events</h3><p>Company meetings, conferences, seminars, and business gatherings.</p></article>
+        <article class="card feature"><div class="ico">🎓</div><h3>School Events</h3><p>School programs, graduations, and special celebrations.</p></article>
+        <article class="card feature"><div class="ico">🌸</div><h3>Venue Styling &amp; Decoration</h3><p>Designing and decorating venues based on your preferred theme.</p></article>
+        <article class="card feature"><div class="ico">🍽️</div><h3>Catering Coordination</h3><p>Arranging food and beverage services for different occasions.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Target market ===== -->
+  <section class="section gold" id="clients">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Who we celebrate with</span><h2>Made for every kind of occasion</h2></div>
+      <div class="pill-grid">
+        <div class="pill-card"><span>👨‍👩‍👧</span><h3>Individuals &amp; Families</h3><p>Birthdays, anniversaries, and other special occasions.</p></div>
+        <div class="pill-card"><span>💑</span><h3>Couples</h3><p>Professional wedding planning and coordination.</p></div>
+        <div class="pill-card"><span>💼</span><h3>Businesses &amp; Companies</h3><p>Corporate events, meetings, and conferences.</p></div>
+        <div class="pill-card"><span>🏫</span><h3>Schools &amp; Universities</h3><p>Graduations, seminars, and school programs.</p></div>
+        <div class="pill-card"><span>🤝</span><h3>Organizations &amp; Groups</h3><p>Gatherings, celebrations, and special occasions.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Packages (from the database) ===== -->
+  <section class="section" id="packages">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Event packages</span><h2>Choose a package, make it yours</h2><p>Prices are starting rates. Add decorations and services when you book.</p></div>
+      <div class="card-grid" id="public-packages"></div>
+      <h3 class="sub-title">Add-on services &amp; decorations</h3>
+      <div class="addon-grid" id="public-addons"></div>
+    </div>
+  </section>
+
+  <!-- ===== Gallery ===== -->
+  <section class="section cream" id="gallery">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Gallery</span><h2>Moments we have made</h2><p>A glimpse of the celebrations we have planned and styled.</p></div>
+      <div class="gallery">
+        <div class="ph" data-label="Weddings"><img src="Pictures\wedding.jpg" alt="Wedding setup" loading="lazy" onerror="this.remove()"></div>
+        <div class="ph" data-label="Birthdays"><img src="Pictures\birthday.jpg" alt="Birthday party" loading="lazy" onerror="this.remove()"></div>
+        <div class="ph" data-label="Corporate Events"><img src="Pictures\corporate.jpg" alt="Corporate event" loading="lazy" onerror="this.remove()"></div>
+        <div class="ph" data-label="School Events"><img src="Pictures\school.jpg" alt="School event" loading="lazy" onerror="this.remove()"></div>
+        <div class="ph" data-label="Venue Styling"><img src="Pictures\styling.jpg" alt="Venue styling" loading="lazy" onerror="this.remove()"></div>
+        <div class="ph" data-label="Catering"><img src="Pictures\catering.jpg" alt="Catering" loading="lazy" onerror="this.remove()"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About: staff + principles ===== -->
+  <section class="section gold" id="about">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">About us</span><h2>Meet our staff</h2></div>
+      <p class="story">ELIVENT is a team of planners, designers and coordinators who turn ideas into events people remember. Get to know the people behind your celebration.</p>
+      <div class="staff-grid" id="staff-grid"></div>
+    </div>
+  </section>
+
+  <section class="section dark" id="principles">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Our core principles</span><h2>Guiding us to deliver excellence in every event we manage</h2></div>
+      <div class="principles">
+        <div class="principle"><i>🤍</i><h3>Integrity</h3><p>We conduct our business with honesty and transparency to build trust with our clients and partners.</p></div>
+        <div class="principle"><i>🎨</i><h3>Creativity</h3><p>We embrace innovative ideas and artistic touches to craft unique and inspiring events.</p></div>
+        <div class="principle"><i>⭐</i><h3>Customer Focus</h3><p>Our clients' satisfaction is our top priority, and we tailor our services to meet their specific needs.</p></div>
+        <div class="principle"><i>🤝</i><h3>Teamwork</h3><p>We believe collaboration and open communication are essential to delivering exceptional results.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Event scheduling: availability + request ===== -->
+  <section class="section" id="book">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Event scheduling</span><h2>Pick an available date</h2><p>Events can only be requested on dates marked available. Choose a date, fill in your details, then pay a small reservation fee to lock it in — your booking is confirmed as soon as the fee is paid.</p></div>
+      <div class="book-grid">
+        <div class="avail" id="avail">
+          <div class="avail-head">
+            <button type="button" class="icon-btn" data-action="cal-prev" aria-label="Previous month">‹</button>
+            <b id="avail-title"></b>
+            <button type="button" class="icon-btn" data-action="cal-next" aria-label="Next month">›</button>
+          </div>
+          <div class="avail-week"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+          <div class="avail-grid" id="avail-grid"></div>
+          <div class="avail-legend"><span class="lg open">Available</span><span class="lg limited">1 slot left</span><span class="lg full">Fully booked</span><span class="lg blocked">Not available</span></div>
+          <p class="hint" id="avail-pick">No date selected yet.</p>
+          <div class="pay-logos"><span>GCash</span><span>Maya</span><span>Card</span><span>Bank transfer</span></div>
+        </div>
+        <form id="booking-form" class="form-card" autocomplete="on"></form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Track & pay ===== -->
+  <section class="section cream" id="track">
+    <div class="wrap narrow">
+      <div class="section-head"><span class="eyebrow">Your booking</span><h2>Track &amp; pay</h2><p>Enter your reference number and email to check your booking, pay a pending reservation fee, or settle your balance by GCash, Maya, card or bank transfer.</p></div>
+      <form id="track-form" class="form-card inline">
+        <label class="field"><span>Reference number</span><input name="ref" placeholder="ELV-1006" required></label>
+        <label class="field"><span>Email address</span><input name="email" type="email" required></label>
+        <button class="btn primary" type="submit">Check status</button>
+      </form>
+      <div id="track-result"></div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section" id="contact">
+    <div class="wrap book-grid">
+      <div class="book-side">
+        <span class="eyebrow">Contact us</span>
+        <h2>Have a question first?</h2>
+        <p>Send us a message and our Venue and Client Relations team will get back to you.</p>
+        <ul class="ticks"><li>hello@elivent.example</li><li>0917 555 0100</li><li>Mon–Sat, 9 AM – 6 PM</li></ul>
+      </div>
+      <form id="inquiry-form" class="form-card">
+        <div class="form-grid">
+          <label class="field"><span>Your name *</span><input name="name" required></label>
+          <label class="field"><span>Email *</span><input name="email" type="email" required></label>
+          <label class="field span2"><span>Subject</span><input name="subject" placeholder="e.g. Debut planning"></label>
+          <label class="field span2"><span>Message *</span><textarea name="message" rows="4" required></textarea></label>
+        </div>
+        <button class="btn primary" type="submit">Send message</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-row">
+    <div><a href="#home" class="brand">ELIVENT</a><p>Event planning &amp; coordination.</p></div>
+    <div class="foot-links"><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#about">About Us</a><a href="#book">Book</a><a href="#track">Track &amp; pay</a></div>
+  </div>
+  <div class="wrap copy">© <span id="year"></span> ELIVENT. All rights reserved.</div>
+</footer>
+
+<div id="modal-root"></div>
+<div id="toasts"></div>
+
+<!-- customer site only: no staff code, accounts or passwords are loaded here -->
+<script src="db.js"></script>
+<script src="common.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
